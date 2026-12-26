@@ -43,3 +43,17 @@ bash ./exercice-final/hello.sh goodbye
 ## Pull Request réalisée
 
 - PR #1 : https://github.com/ouiamelmoutfi-lab/Lab-3-Lab-Git-avance/pull/1 (`develop` → `main`, fusionnée)
+
+## Captures GitHub réelles
+
+**Figure 08 — Page principale du dépôt GitHub.** Dépôt `Lab-3-Lab-Git-avance` avec les 4 branches (`main`, `develop`, `feature-A`, `feature-B`).
+
+![Dépôt GitHub Lab 3](captures/08-github-repo.png)
+
+**Figure 09 — Pull Request #1 fusionnée (`develop` → `main`).**
+
+![PR #1 fusionnée Lab 3](captures/09-github-pr1-merged.png)
+
+**Figure 10 — Modifications (Diff) de la Pull Request #1.** Vue `Files changed` montrant `greetA.sh` et `test_greet.sh`.
+
+![Diff PR #1 Lab 3](captures/10-github-pr1-diff.png)
